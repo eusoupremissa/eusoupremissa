@@ -14,7 +14,7 @@ Meu contato com Linux começou em 2014, com o BackTrack. Hoje uso Linux no desen
 
 ## Código aberto
 
-No [OSCDA](https://github.com/eusoupremissa/OSCDA), trabalho em C e Python para executar kernels CUDA em GPUs AMD no Linux. O projeto traduz PTX para AMDGPU, carrega kernels via ROCm e HIP e valida a execução em uma Radeon RX 6600.
+No [OSCDA](https://github.com/eusoupremissa/OSCDA), desenvolvo em C uma camada experimental de compatibilidade CUDA para GPUs Intel no Linux. O projeto utiliza a API Level Zero para gerenciamento de dispositivos, memória e operações computacionais, com foco em estabilidade, controle de recursos e futura tradução de kernels PTX para SPIR-V.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
